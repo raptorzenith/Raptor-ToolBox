@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "raptor-toolbox",
+  "name": "Raptor ToolBox",
+  "version": "0.2.0-alpha.1",
+  "author": "RaptorZenith",
+  "publisher": "RAPTOR",
+  "type": "desktop",
+  "category": "utilities",
+  "status": "development",
+  "channel": "alpha",
+  "description": {
+    "fr": "Lanceur d’utilitaires Windows et de raccourcis personnalisés.",
+    "en": "Windows utilities and custom shortcut launcher."
+  },
+  "repository": "raptorzenith/Raptor-ToolBox",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "platforms": [
+    "windows-x64"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sourceEntry": "Build.cmd",
+  "assets": {
+    "icon": "assets/raptor/icon.png",
+    "cover": "assets/raptor/cover.png",
+    "screenshots": [
+      "assets/raptor/screenshots/toolbox.png"
+    ],
+    "banner": "assets/raptor/banner.png"
+  },
+  "distribution": {
+    "releaseTag": "v0.2.0-alpha.1",
+    "packages": [
+      {
+        "platform": "windows-x64",
+        "executable": "RaptorToolBox-Portable-x64-v0.2.0-alpha.1.exe",
+        "filename": "RaptorToolBox-Portable-x64-v0.2.0-alpha.1.exe",
+        "format": "exe"
+      },
+      {
+        "platform": "windows-x64",
+        "executable": "Raptor-ToolBox.exe",
+        "filename": "RaptorToolBox-Portable-x64-v0.2.0-alpha.1.zip",
+        "format": "zip"
+      },
+      {
+        "platform": "windows-x64",
+        "executable": "Raptor-ToolBox.exe",
+        "filename": "RaptorToolBox-Setup-x64-v0.2.0-alpha.1.exe",
+        "format": "exe"
+      }
+    ],
+    "provider": "github-releases"
+  },
+  "capabilities": {
+    "updatable": true,
+    "portable": true,
+    "installable": true,
+    "requiresAdmin": false,
+    "uninstallable": true,
+    "repairable": true,
+    "offline": true,
+    "launchable": true
+  },
+  "dependencies": [
+    "Windows x64, .NET Framework 4.8",
+    "WMI for process tracking"
+  ],
+  "links": {
+    "documentation": "docs/RAPTOR_HUB.md",
+    "changelog": "CHANGELOG.md"
+  },
+  "website": "https://www.raptordev.eu"
+}

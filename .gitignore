@@ -1,0 +1,14 @@
+*.exe
+*.pdb
+*.zip
+*.user
+*.bak
+*.tmp
+.env*
+*.key
+*.pfx
+.vs/
+dist/
+build/
+node_modules/
+tools.txt
